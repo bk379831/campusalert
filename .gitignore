@@ -12,3 +12,5 @@ crash.log
 # Terraform state backups
 terraform-state-backup*.json
 
+
+gitleaks-*-report.json

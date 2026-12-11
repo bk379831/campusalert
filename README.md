@@ -21,23 +21,14 @@ CampusAlert는 CloudStack 클라우드 환경에서 웹 서비스를 구축하�
 Terraform을 활용한 인프라 자동화와 Nginx 기반 로드밸런싱 및 캐시 구성을 통해 서비스의 가용성과 운영 효율성을 확보하는 것을 목표로 합니다.
 
 
-
 ## 2. 서버 구성
 
-
-
 | 서버 | 역할 | 사양 |
-
 |---|---|---|
-
 | lb01 | Load Balancer 1 | Small |
-
 | lb02 | Load Balancer 2 | Small |
-
 | web01 | Web Server 1 | Medium |
-
 | web02 | Web Server 2 | Medium |
-
 
 
 ## 3. 사용 기술

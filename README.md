@@ -51,58 +51,31 @@ Terraform을 활용한 인프라 자동화와 Nginx 기반 로드밸런싱 및 �
 
 ## 4. 프로젝트 디렉터리 구조
 
-
-
 ```text
-
 campusalert/
-
 ├── app/
-
 │   ├── app.py
-
 │   ├── index.html
-
 │   └── requirements.txt
-
 ├── config/
-
 │   ├── campusalert-cache.conf
-
 │   ├── campusalert.nginx
-
 │   ├── campusalert.nginx.generated
-
 │   ├── campusalert.nginx.tftpl
-
 │   └── campusalert.service
-
 ├── scripts/
-
 │   ├── deploy-lb-safe.sh
-
 │   ├── deploy-lb.sh
-
 │   ├── deploy-web.sh
-
 │   └── generate-nginx.ps1
-
 └── terraform/
-
-&#x20;   ├── main.tf
-
-&#x20;   ├── provider.tf
-
-&#x20;   ├── variables.tf
-
-&#x20;   ├── outputs.tf
-
-&#x20;   ├── cloud-init.yaml.tftpl
-
-&#x20;   └── terraform.tfvars.example
-
+    ├── main.tf
+    ├── provider.tf
+    ├── variables.tf
+    ├── outputs.tf
+    ├── cloud-init.yaml.tftpl
+    └── terraform.tfvars.example
 ```
-
 
 
 ## 5. Terraform

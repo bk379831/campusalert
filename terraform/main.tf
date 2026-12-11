@@ -25,7 +25,7 @@ locals {
   }
 }
 
-# 3. VM 3대 생성
+# 3. VM 4대 생성
 resource "cloudstack_instance" "servers" {
   for_each = local.servers
 

@@ -1,16 +1,16 @@
-\# CampusAlert
+﻿# CampusAlert
 
 
 
-\*\*CampusAlert Infrastructure Design and Implementation\*\*
+**CampusAlert Infrastructure Design and Implementation**
 
 
 
-\- GitHub Repository: https://github.com/bk379831/campusalert
+- GitHub Repository: https://github.com/bk379831/campusalert
 
 
 
-\## 1. 프로젝트 소개
+## 1. 프로젝트 소개
 
 
 
@@ -22,7 +22,7 @@ Terraform을 활용한 인프라 자동화와 Nginx 기반 로드밸런싱 및 �
 
 
 
-\## 2. 서버 구성
+## 2. 서버 구성
 
 
 
@@ -40,25 +40,25 @@ Terraform을 활용한 인프라 자동화와 Nginx 기반 로드밸런싱 및 �
 
 
 
-\## 3. 사용 기술
+## 3. 사용 기술
 
 
 
-\- CloudStack: 클라우드 인프라
+- CloudStack: 클라우드 인프라
 
-\- Terraform: 인프라 자동화
+- Terraform: 인프라 자동화
 
-\- Ubuntu 24.04: 서버 운영체제
+- Ubuntu 24.04: 서버 운영체제
 
-\- Nginx: 웹 서버 및 로드밸런싱
+- Nginx: 웹 서버 및 로드밸런싱
 
-\- Python: 애플리케이션 구현
+- Python: 애플리케이션 구현
 
-\- Git / GitHub: 버전 관리
+- Git / GitHub: 버전 관리
 
 
 
-\## 4. 프로젝트 디렉터리 구조
+## 4. 프로젝트 디렉터리 구조
 
 
 
@@ -114,7 +114,7 @@ campusalert/
 
 
 
-\## 5. Terraform
+## 5. Terraform
 
 
 
@@ -142,21 +142,21 @@ terraform output
 
 
 
-\## 6. 보안 관리
+## 6. 보안 관리
 
 
 
-\- API 인증정보는 환경변수로 관리합니다.
+- API 인증정보는 환경변수로 관리합니다.
 
-\- Terraform State 및 인증정보 파일은 Git 업로드 대상에서 제외합니다.
+- Terraform State 및 인증정보 파일은 Git 업로드 대상에서 제외합니다.
 
-\- `.gitignore`를 이용해 민감정보와 로컬 캐시를 보호합니다.
+- `.gitignore`를 이용해 민감정보와 로컬 캐시를 보호합니다.
 
-\- Gitleaks를 이용해 소스 파일과 Git 커밋 이력을 검사합니다.
+- Gitleaks를 이용해 소스 파일과 Git 커밋 이력을 검사합니다.
 
 
 
-\## 7. GitHub Repository
+## 7. GitHub Repository
 
 
 
@@ -164,7 +164,8 @@ terraform output
 
 
 
-\*\*https://github.com/bk379831/campusalert\*\*
+**https://github.com/bk379831/campusalert**
+
 
 
 

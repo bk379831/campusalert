@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars
+!.tfvars.example
+.env
+*.pem
+*.key
+crash.log
+
+# Terraform state backups
+terraform-state-backup*.json
+

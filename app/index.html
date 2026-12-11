@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusAlert | 캠퍼스 안전 공지</title>
+  <style>
+    :root { font-family: Arial, sans-serif; color: #172033; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f7fb; }
+    header { background: #173b74; color: white; padding: 26px 20px; }
+    header .wrap, main { max-width: 900px; margin: auto; }
+    header h1 { margin: 0 0 8px; font-size: 28px; }
+    header p { margin: 0; color: #d7e5f8; }
+    main { padding: 28px 20px; }
+    .intro { background: white; border-radius: 14px; padding: 24px;
+             margin-bottom: 20px; border: 1px solid #e0e7f0; }
+    .intro h2 { margin-top: 0; }
+    #status { color: #55647b; font-size: 14px; }
+    .notice { background: white; padding: 20px; margin: 12px 0;
+              border-radius: 12px; border: 1px solid #e0e7f0; }
+    .notice h3 { margin: 8px 0; }
+    .tag { font-size: 12px; padding: 4px 9px; border-radius: 20px;
+           background: #e7efff; color: #24539b; }
+    .notice p { line-height: 1.7; color: #4c5b70; }
+    footer { text-align: center; color: #718096; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>CampusAlert</h1>
+      <p>캠퍼스 안전 및 긴급 공지 안내 서비스</p>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <h2>캠퍼스 공지사항</h2>
+      <p>학교 내 안전 및 시설 관련 안내를 확인하세요.</p>
+      <div id="status">공지사항을 불러오는 중...</div>
+    </section>
+    <section id="notices"></section>
+  </main>
+  <footer>CampusAlert · 인프라 설계 및 구축 프로젝트</footer>
+
+  <script>
+    async function loadNotices() {
+      const status = document.getElementById("status");
+      const container = document.getElementById("notices");
+
+      try {
+        const response = await fetch("/api/notices");
+        if (!response.ok) throw new Error("HTTP " + response.status);
+
+        const notices = await response.json();
+        status.textContent = `공지사항 ${notices.length}건`;
+
+        container.replaceChildren();
+        for (const notice of notices) {
+          const article = document.createElement("article");
+          article.className = "notice";
+
+          const tag = document.createElement("span");
+          tag.className = "tag";
+          tag.textContent = notice.category;
+
+          const title = document.createElement("h3");
+          title.textContent = notice.title;
+
+          const body = document.createElement("p");
+          body.textContent = notice.content;
+
+          article.append(tag, title, body);
+          container.appendChild(article);
+        }
+      } catch (error) {
+        status.textContent = "공지사항을 불러오지 못했습니다.";
+        console.error(error);
+      }
+    }
+
+    loadNotices();
+  </script>
+</body>
+</html>

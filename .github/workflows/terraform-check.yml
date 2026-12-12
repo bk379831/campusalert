@@ -33,6 +33,11 @@ jobs:
       - name: Initialize Terraform
         run: terraform init -backend=false -input=false
 
+      - name: Create temporary SSH public key for validation
+        run: |
+          mkdir -p "$HOME/.ssh"
+          ssh-keygen -t ed25519 -N "" -f "$HOME/.ssh/campusalert_ed25519" -q
+
       - name: Validate Terraform
         run: terraform validate -no-color
 

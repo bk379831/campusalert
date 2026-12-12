@@ -1,0 +1,5 @@
+﻿2026-12-12T03:00:00Z INFO CampusAlert application started
+2026-12-12T03:01:00Z WARN Unusual outbound connection detected
+2026-12-12T03:01:05Z WARN Destination: 203.0.113.10:443
+2026-12-12T03:01:10Z ALERT Possible credential exposure detected
+2026-12-12T03:02:00Z INFO Security investigation started

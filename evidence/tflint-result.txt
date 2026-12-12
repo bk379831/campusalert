@@ -1,0 +1,2 @@
+﻿TFLint: No issues found.
+ExitCode=0
